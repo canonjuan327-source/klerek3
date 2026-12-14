@@ -1,0 +1,9 @@
+CATATAN BUILD
+
+Proyek ditargetkan ke Android API 36 (Android 16) dan minimum Android 6.0 / API 23.
+Target API 36 dipilih agar penggunaan jaringan lokal tetap sesuai panduan kompatibilitas Android saat ini; perlindungan jaringan lokal wajib untuk aplikasi yang menargetkan API 37 atau lebih tinggi.
+
+Perlu Android Studio + Android SDK Platform 36 + JDK 17.
+
+Tidak ada APK yang diklaim sudah jadi: container sesi ini tidak memiliki Android SDK maupun Gradle untuk melakukan kompilasi APK.
+Build correction (2026-12-14): MainActivity uses Button.setAllCaps(false), the valid Android TextView API, instead of the invalid setTextAllCaps(false).

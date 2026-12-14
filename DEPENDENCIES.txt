@@ -1,0 +1,9 @@
+NanoHTTPD 2.3.1
+Maven coordinate: org.nanohttpd:nanohttpd:2.3.1
+Purpose: local HTTP server
+
+ZXing Core 3.5.3
+Maven coordinate: com.google.zxing:core:3.5.3
+Purpose: QR Code generation
+
+Android platform SQLite API is provided by the Android OS.

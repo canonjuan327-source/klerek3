@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151515">
+<title>Uang Klerek POS</title>
+<style>
+:root{--bg:#101112;--panel:#191b1d;--panel2:#202326;--line:#303438;--text:#f4f4f2;--muted:#9ca3a9;--orange:#f28b26;--orange2:#ffb35d;--green:#59c58b;--red:#ff7878;--shadow:0 18px 50px rgba(0,0,0,.24)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -15%,rgba(242,139,38,.12),transparent 32%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}.wrap{max-width:1180px;margin:auto;padding:30px 22px 64px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:27px}.brand{display:flex;align-items:center;gap:13px}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(145deg,var(--orange2),#de6c12);display:grid;place-items:center;color:#1a120b;font-weight:900;font-size:17px;box-shadow:0 8px 25px #f28b2630}.brand h1{font-size:20px;margin:0;letter-spacing:-.5px}.brand p{margin:1px 0 0;color:var(--muted);font-size:12px}.local{border:1px solid #315443;color:#8de0b2;background:#173326;padding:7px 11px;border-radius:99px;font-size:12px;white-space:nowrap}.hero{margin:0 0 20px}.eyebrow{color:var(--orange2);text-transform:uppercase;letter-spacing:1.8px;font-size:11px;font-weight:800}.hero h2{font-size:clamp(26px,4vw,38px);line-height:1.12;letter-spacing:-1.2px;margin:8px 0}.hero p{color:var(--muted);margin:0;max-width:680px}.panel{background:linear-gradient(160deg,#1b1e20,#17191b);border:1px solid var(--line);border-radius:19px;padding:22px;box-shadow:var(--shadow);margin-bottom:18px}.section-head{display:flex;align-items:center;gap:10px;margin-bottom:15px}.step{width:27px;height:27px;border-radius:8px;display:grid;place-items:center;background:#382615;color:var(--orange2);font-weight:800;font-size:12px}.section-head h3{margin:0;font-size:16px}.upload{display:block;border:1.5px dashed #53585d;background:#141618;border-radius:14px;padding:25px;text-align:center;cursor:pointer;transition:.2s}.upload:hover,.upload.drag{border-color:var(--orange);background:#211a14}.upload svg{width:32px;height:32px;color:var(--orange2);margin-bottom:8px}.upload strong{display:block;font-size:15px}.upload span{display:block;color:var(--muted);font-size:12px;margin-top:5px}.fileline{display:none;align-items:center;justify-content:space-between;gap:12px;background:#202326;border:1px solid #3a3e42;border-radius:10px;padding:10px 12px;margin-top:12px;font-size:13px}.fileline.show{display:flex}.filemeta{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.linkbtn{border:0;background:none;color:var(--orange2);cursor:pointer;font-size:12px}.formgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:13px}.field label{display:block;font-size:12px;color:#c5c9cc;margin-bottom:7px;font-weight:700}.field input,.field select{width:100%;padding:12px 13px;background:#111416;color:var(--text);border:1px solid #3a4045;border-radius:10px;outline:none}.field input:focus,.field select:focus{border-color:var(--orange);box-shadow:0 0 0 3px #f28b2618}.hint{font-size:11px;color:var(--muted);margin-top:6px}.actions{display:flex;align-items:center;gap:13px;margin-top:17px;flex-wrap:wrap}.primary{border:0;border-radius:11px;padding:12px 18px;background:linear-gradient(130deg,#ffad4f,#e77a16);font-weight:800;color:#20150d;cursor:pointer;box-shadow:0 8px 22px #e77a1628}.primary:disabled{opacity:.55;cursor:wait}.subtle{color:var(--muted);font-size:12px}.formula{margin-top:16px;padding:12px 14px;border-radius:10px;background:#131719;border:1px solid #2e3438;color:#c9ced1;font-size:12px}.formula b{color:var(--orange2)}.results{display:none}.results.show{display:block}.summary-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:15px}.metric{background:#202326;border:1px solid #353a3f;border-radius:13px;padding:15px;min-width:0}.metric .label{color:var(--muted);font-size:11px}.metric .value{font-size:clamp(17px,2vw,23px);font-weight:850;letter-spacing:-.5px;margin-top:5px;overflow-wrap:anywhere}.metric.main{border-color:#75471f;background:linear-gradient(140deg,#332416,#211c17)}.metric.main .value{color:#ffc078;font-size:clamp(22px,2.5vw,29px)}.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.tag{font-size:11px;color:#cdd1d3;background:#24292c;border:1px solid #3b4145;border-radius:99px;padding:6px 9px}.tag.warn{color:#ffd09a;border-color:#704b28;background:#302316}.subpanel{background:#171a1c;border:1px solid #30363a;border-radius:13px;padding:15px;margin-top:14px}.subpanel h4{font-size:14px;margin:0 0 10px}.date-list{display:flex;flex-wrap:wrap;gap:8px}.date-chip{padding:9px 11px;background:#22272a;border:1px solid #3a4145;border-radius:10px;min-width:145px}.date-chip.active{border-color:#9c632e;background:#2c2117}.date-chip strong{display:block;font-size:12px}.date-chip span{font-size:11px;color:var(--muted)}.table-wrap{overflow:auto;border:1px solid #33393d;border-radius:12px}table{border-collapse:collapse;width:100%;min-width:930px;font-size:12px}th,td{padding:10px 11px;text-align:left;border-bottom:1px solid #303539;white-space:nowrap}th{position:sticky;top:0;background:#252a2d;color:#cbd0d3;font-size:11px}td{color:#e2e4e5}tr:last-child td{border-bottom:0}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}.table-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 10px}.table-title h4{margin:0;font-size:14px}.export{border:1px solid #5b6267;background:#24292c;color:#f1f1ef;border-radius:9px;padding:8px 11px;font-size:12px;cursor:pointer}.export:hover{border-color:var(--orange)}.notice{font-size:12px;color:#bac1c5;margin-top:13px;line-height:1.6}.notice strong{color:#f2bd81}.error{display:none;background:#351c1d;border:1px solid #72383b;color:#ffb6b6;padding:12px 14px;border-radius:11px;margin-top:14px;font-size:13px}.error.show{display:block}.loading{display:none;color:var(--orange2);font-size:12px}.loading.show{display:inline}.db-list{margin:0;padding-left:18px;color:var(--muted);font-size:11px}.footer{color:#6f777c;text-align:center;font-size:11px;margin-top:25px}@media(max-width:780px){.wrap{padding:20px 14px 44px}.formgrid{grid-template-columns:1fr 1fr}.summary-grid{grid-template-columns:1fr 1fr}.panel{padding:16px}.top{align-items:flex-start}.local{font-size:10px}}@media(max-width:440px){.formgrid{grid-template-columns:1fr}.top{flex-direction:column}.local{align-self:flex-start}.summary-grid{gap:8px}.metric{padding:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="logo">UK</div><div><h1>Uang Klerek POS</h1><p>Pemeriksa transaksi dari database ZIP</p></div></div>
+    <div class="local">Diproses lokal di komputer ini</div>
+  </header>
+  <section class="hero"><div class="eyebrow">POS DATABASE ANALYZER</div><h2>Cek hasil uang klerek.<br>Tanpa tercampur tanggal lain.</h2><p>Unggah ZIP database POS, tentukan NIK dan tanggal transaksi, lalu lihat total klerek, rincian transaksi, serta aktivitas NIK pada tanggal lainnya.</p></section>
+
+  <section class="panel">
+    <div class="section-head"><div class="step">01</div><h3>Unggah database ZIP</h3></div>
+    <label class="upload" id="dropzone" for="zipFile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4m0 0L7 9m5-5 5 5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" stroke-linecap="round"/></svg>
+      <strong>Pilih file ZIP atau tarik ke area ini</strong><span>File .db di dalam ZIP akan dibaca otomatis. Maksimum ZIP 120 MB.</span>
+      <input id="zipFile" type="file" accept=".zip,application/zip" hidden>
+    </label>
+    <div class="fileline" id="fileline"><div class="filemeta" id="filename"></div><button class="linkbtn" id="removeFile" type="button">Hapus file</button></div>
+    <div class="error" id="error"></div>
+  </section>
+
+  <section class="panel">
+    <div class="section-head"><div class="step">02</div><h3>Filter transaksi</h3></div>
+    <div class="formgrid">
+      <div class="field"><label for="nik">NIK Kasir</label><input id="nik" inputmode="numeric" autocomplete="off" placeholder="Contoh: 26042072"></div>
+      <div class="field"><label for="date">Tanggal transaksi</label><input id="date" type="date"><div class="hint">Tanggal yang dipilih dihitung saja.</div></div>
+      <div class="field"><label for="nikColumn">Dasar filter NIK</label><select id="nikColumn"><option value="user_id" selected>NIK Kasir (user_id)</option><option value="nik_trans">NIK transaksi (nik_trans)</option></select><div class="hint">Default mengikuti pengecekan sebelumnya.</div></div>
+    </div>
+    <div class="actions"><button class="primary" id="analyze">Hitung uang klerek</button><span class="loading" id="loading">Membaca ZIP dan menghitung transaksi…</span><span class="subtle">Tidak mengubah database asli.</span></div>
+    <div class="formula"><b>Rumus uang klerek:</b> total_faktur − discount − card − voucher − cash_out − wallet − refund + charity − ol_payment</div>
+  </section>
+
+  <section class="results" id="results">
+    <div class="section-head"><div class="step">03</div><h3>Hasil pemeriksaan</h3></div>
+    <div class="summary-grid">
+      <div class="metric main"><div class="label">TOTAL UANG KLEREK</div><div class="value" id="totalKlerek">Rp0</div></div>
+      <div class="metric"><div class="label">JUMLAH TRANSAKSI</div><div class="value" id="totalTrans">0</div></div>
+      <div class="metric"><div class="label">TOTAL FAKTUR</div><div class="value" id="totalFaktur">Rp0</div></div>
+      <div class="metric"><div class="label">TRANSAKSI NIK DI SEMUA TANGGAL</div><div class="value" id="allDatesCount">0</div></div>
+    </div>
+    <div class="meta-row" id="meta"></div>
+    <div class="subpanel"><h4>Rincian tanggal untuk NIK ini</h4><div class="date-list" id="dateList"></div><div class="notice">Bagian ini membantu mendeteksi transaksi di luar tanggal yang dipilih. Hanya tanggal pilihan yang masuk ke total uang klerek di atas.</div></div>
+    <div class="table-title"><h4>Komponen perhitungan</h4></div>
+    <div class="table-wrap"><table style="min-width:500px"><thead><tr><th>Komponen</th><th class="num">Nominal</th><th>Perlakuan</th></tr></thead><tbody id="components"></tbody></table></div>
+    <div class="table-title"><h4>Detail transaksi pada tanggal pilihan</h4><button class="export" id="exportCsv" type="button">Ekspor CSV</button></div>
+    <div class="table-wrap"><table><thead><tr><th>No.</th><th>Tanggal</th><th>Jam</th><th>No. Faktur</th><th>NIK user_id</th><th>NIK transaksi</th><th class="num">Total faktur</th><th class="num">Diskon</th><th class="num">Kartu</th><th class="num">Voucher</th><th class="num">Cash out</th><th class="num">Wallet</th><th class="num">Refund</th><th class="num">Charity</th><th class="num">Online</th><th class="num">Uang klerek</th><th>Sumber DB</th></tr></thead><tbody id="detailRows"></tbody></table></div>
+    <div class="subpanel"><h4>Status file database</h4><ul class="db-list" id="dbReport"></ul><div class="notice" id="dedupeNote"></div></div>
+    <p class="notice"><strong>Catatan:</strong> Perhitungan ini memakai tabel <code>tx_tsale</code> dan rumus yang ditampilkan. Pastikan dasar filter NIK sesuai kebutuhan. Jika ada transaksi duplikat dengan faktur yang sama di beberapa file, salinan lintas file dilewati dan jumlahnya dilaporkan.</p>
+  </section>
+  <div class="footer">Uang Klerek POS · Analisis lokal · Tidak mengirim file ke server eksternal</div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+let chosenFile = null;
+let lastResult = null;
+const rupiah = n => new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n||0));
+const num = n => new Intl.NumberFormat('id-ID').format(Number(n||0));
+const dateFmt = iso => { if(!iso) return '-'; const [y,m,d]=iso.split('-'); return `${d}/${m}/${y}`; };
+function setFile(file){
+  if(!file) return;
+  if(!file.name.toLowerCase().endsWith('.zip')){showError('File harus berformat .zip.');return;}
+  chosenFile=file; $('filename').textContent=`${file.name} · ${(file.size/1024/1024).toFixed(2)} MB`; $('fileline').classList.add('show'); clearError();
+}
+function showError(message){$('error').textContent=message;$('error').classList.add('show');}
+function clearError(){$('error').textContent='';$('error').classList.remove('show');}
+$('zipFile').addEventListener('change',e=>setFile(e.target.files[0]));
+$('removeFile').addEventListener('click',()=>{chosenFile=null;$('zipFile').value='';$('fileline').classList.remove('show');clearError();});
+const dz=$('dropzone');
+['dragenter','dragover'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add('drag');}));
+['dragleave','drop'].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove('drag');}));
+dz.addEventListener('drop',e=>setFile(e.dataTransfer.files[0]));
+// Default date follows the local date on the device running this app.
+$('date').value = new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+$('analyze').addEventListener('click', async ()=>{
+  clearError();
+  const nik=$('nik').value.trim(); const date=$('date').value;
+  if(!chosenFile){showError('Pilih file ZIP terlebih dahulu.');return;}
+  if(!nik){showError('Isi NIK kasir terlebih dahulu.');return;}
+  if(!date){showError('Pilih tanggal transaksi.');return;}
+  $('analyze').disabled=true;$('loading').classList.add('show');$('results').classList.remove('show');
+  try{
+    const form=new FormData();form.append('file',chosenFile);form.append('nik',nik);form.append('date',date);form.append('nik_column',$('nikColumn').value);
+    const response=await fetch('/api/analyze',{method:'POST',body:form});
+    const data=await response.json();
+    if(!response.ok) throw new Error(data.error||'Gagal menganalisis database.');
+    lastResult=data;render(data);$('results').classList.add('show');
+  }catch(err){showError(err.message||'Terjadi kesalahan.');}
+  finally{$('analyze').disabled=false;$('loading').classList.remove('show');}
+});
+function render(data){
+  const s=data.summary, selectedDate=data.target_date;
+  $('totalKlerek').textContent=rupiah(s.klerek);$('totalTrans').textContent=num(data.matching_selected_date);$('totalFaktur').textContent=rupiah(s.total_faktur);$('allDatesCount').textContent=num(data.matching_all_dates);
+  $('meta').innerHTML='';
+  const tags=[`NIK ${data.target_nik}`,`Tanggal ${dateFmt(selectedDate)}`,`Filter ${data.nik_column}`,`${data.zip_db_count} file database`];
+  if(data.duplicates_skipped) tags.push(`${data.duplicates_skipped} duplikat dilewati`);
+  tags.forEach(t=>{const span=document.createElement('span');span.className='tag';span.textContent=t;$('meta').appendChild(span);});
+  $('dateList').innerHTML='';
+  if(!data.date_summary.length){$('dateList').textContent='Tidak ada transaksi untuk NIK ini di dalam ZIP.';}
+  data.date_summary.forEach(g=>{
+    const div=document.createElement('div');div.className='date-chip'+(g.date===selectedDate?' active':'');
+    const strong=document.createElement('strong');strong.textContent=dateFmt(g.date)+(g.date===selectedDate?' · DIPILIH':'');
+    const span=document.createElement('span');span.textContent=`${num(g.count)} transaksi · ${rupiah(g.klerek)}`;
+    div.append(strong,span);$('dateList').appendChild(div);
+  });
+  const componentRows=[
+    ['Total faktur',s.total_faktur,'Tambah'],['Diskon',s.discount,'Kurang'],['Kartu',s.card,'Kurang'],['Voucher',s.voucher,'Kurang'],['Cash out',s.cash_out,'Kurang'],['Wallet',s.wallet,'Kurang'],['Refund',s.refund,'Kurang'],['Charity',s.charity,'Tambah'],['Online payment',s.ol_payment,'Kurang']
+  ];
+  $('components').innerHTML='';componentRows.forEach(([label,value,op])=>{const tr=document.createElement('tr');[label,rupiah(value),op].forEach((v,i)=>{const td=document.createElement('td');td.textContent=v;if(i===1)td.className='num';tr.appendChild(td);});$('components').appendChild(tr);});
+  $('detailRows').innerHTML='';
+  if(!data.details.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=17;td.textContent='Tidak ada transaksi yang cocok dengan NIK dan tanggal pilihan.';tr.appendChild(td);$('detailRows').appendChild(tr);}
+  data.details.forEach((r,i)=>{
+    const tr=document.createElement('tr');const cells=[i+1,dateFmt(r.date),r.time||'-',r.faktur||'-',r.user_id||'-',r.nik_trans||'-',rupiah(r.total_faktur),rupiah(r.discount),rupiah(r.card),rupiah(r.voucher),rupiah(r.cash_out),rupiah(r.wallet),rupiah(r.refund),rupiah(r.charity),rupiah(r.ol_payment),rupiah(r.klerek),r.source_file];
+    cells.forEach((v,j)=>{const td=document.createElement('td');td.textContent=v;if(j>=6&&j<=15)td.className='num';tr.appendChild(td);});$('detailRows').appendChild(tr);
+  });
+  $('dbReport').innerHTML='';data.db_report.forEach(d=>{const li=document.createElement('li');li.textContent=`${d.file}: ${d.status} (${num(d.rows)} baris cocok sebelum deduplikasi)`;$('dbReport').appendChild(li);});
+  data.skipped_files.forEach(d=>{const li=document.createElement('li');li.textContent=`${d.file}: dilewati. ${d.reason}`;$('dbReport').appendChild(li);});
+  $('dedupeNote').textContent=data.duplicates_skipped?`${data.duplicates_skipped} transaksi duplikat dengan kunci toko + tanggal + kasir + faktur dilewati agar tidak terhitung dua kali.`:'Tidak ada duplikasi faktur lintas file yang terdeteksi.';
+}
+$('exportCsv').addEventListener('click',()=>{
+  if(!lastResult)return;
+  const headers=['Tanggal','Jam','Nomor Faktur','user_id','nik_trans','Total Faktur','Diskon','Kartu','Voucher','Cash Out','Wallet','Refund','Charity','Online Payment','Uang Klerek','Sumber DB'];
+  const keys=['date','time','faktur','user_id','nik_trans','total_faktur','discount','card','voucher','cash_out','wallet','refund','charity','ol_payment','klerek','source_file'];
+  const csv=[headers,...lastResult.details.map(r=>keys.map(k=>r[k]??''))].map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+  const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`Uang_Klerek_${lastResult.target_nik}_${lastResult.target_date}.csv`;a.click();URL.revokeObjectURL(url);
+});
+</script>
+</body>
+</html>
